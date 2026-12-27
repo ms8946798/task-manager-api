@@ -1,0 +1,7 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      JWT_SECRET: ${JWT_SECRET:-local-dev-secret-change-me-before-deploying}
